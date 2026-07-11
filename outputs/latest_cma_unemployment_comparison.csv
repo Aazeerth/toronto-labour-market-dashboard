@@ -1,0 +1,4 @@
+reference_date,city,geography,indicator,statistic,data_type,unit_of_measure,scalar_factor,value,status,indicator_standard
+2026-05-01,Toronto,"Toronto, Ontario",Unemployment rate,Estimate,Seasonally adjusted,Percent,units,6.8,,unemployment_rate
+2026-05-01,Montréal,"Montréal, Quebec",Unemployment rate,Estimate,Seasonally adjusted,Percent,units,6.5,,unemployment_rate
+2026-05-01,Vancouver,"Vancouver, British Columbia",Unemployment rate,Estimate,Seasonally adjusted,Percent,units,6.4,,unemployment_rate
